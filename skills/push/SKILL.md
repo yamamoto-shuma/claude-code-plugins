@@ -1,17 +1,14 @@
 ---
 name: push
 description: 変更をリモートにgit pushする
-argument-hint: all
-allowed-tools: Bash(git branch:*), Bash(git status:*), Bash(git diff:*), Bash(git add:*), Bash(git commit:*), Bash(git push:*)
-model: claude-haiku-4-5-20251001
 ---
 
 # 手順
 
-0. ユーザから引数(all)が渡されていない場合、変更されたファイルを`git status`で確認した上で以下を聞く
+0. $ARGUMENTSが`all`でない場合、変更されたファイルを`git status`で確認した上で以下を聞く
     ```
     現在以下のファイルが変更されています。どのファイルをpushしますか？(複数指定可)
-    
+
     {git statusで確認した変更ファイル一覧}
 
     ※ 全ての変更をpushする場合は**all**と入力してください

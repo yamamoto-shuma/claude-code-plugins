@@ -1,8 +1,6 @@
 ---
 name: mkpr
 description: ブランチとPRを新規作成する
-allowed-tools: Bash(git switch:*), Bash(git pull:*), Bash(git commit:*), Bash(git push:*), Bash(gh pr create:*)
-model: claude-haiku-4-5-20251001
 ---
 
 # 手順
