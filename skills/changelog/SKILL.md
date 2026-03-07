@@ -1,7 +1,6 @@
 ---
 name: changelog
 description: CHANGELOGを更新する
-model: claude-haiku-4-5-20251001
 ---
 
 # バージョン更新の基準
@@ -35,4 +34,3 @@ model: claude-haiku-4-5-20251001
 1. バージョン更新の基準に従って`@CHANGELOG.md`を更新する
 
 2. `@.claude-plugin/plugin.json`の`version`を更新する
-

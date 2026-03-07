@@ -1,9 +1,6 @@
 ---
 name: revpr
 description: PRをレビューする
-argument-hint: [PR Number]
-allowed-tools: Bash(gh api:*)
-model: claude-haiku-4-5-20251001
 ---
 
 # 概要
@@ -12,7 +9,7 @@ model: claude-haiku-4-5-20251001
 
 # 手順
 
-0. ユーザから引数が渡されていない場合は以下を聞く
+0. $ARGUMENTSが空の場合は以下を聞く
     ```
     PRの番号を教えてください。
     ```

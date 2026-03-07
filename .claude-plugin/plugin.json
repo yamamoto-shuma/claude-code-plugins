@@ -1,7 +1,7 @@
 {
   "name": "my-claude-code-plugin",
   "description": "開発効率を上げるためのプラグイン",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": {
     "name": "Yamamoto Shuma"
   }
